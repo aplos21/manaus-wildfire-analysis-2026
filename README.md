@@ -1,0 +1,1 @@
+# manaus-wildfire-analysis-2026
